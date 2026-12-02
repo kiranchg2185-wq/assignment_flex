@@ -43,9 +43,9 @@
   background-color: red;
 }
 
-.sc2child3{
-    width: 30%;
-    background-color: chartreuse;
+.sc2child3 {
+  width: 30%;
+  background-color: chartreuse;
 }
 
 /* Scenario 3 right container bigger than the rest */
@@ -69,7 +69,37 @@
   background-color: red;
 }
 
-.sc3child3{
-    width: 50%;
-    background-color: chartreuse;
+.sc3child3 {
+  width: 50%;
+  background-color: chartreuse;
+}
+
+/* scenario 4 */
+
+.sc4parent {
+  display: flex;
+  height: 50px;
+  padding: 10px;
+  justify-content: center;
+  background-color: rgb(11, 11, 75);
+}
+
+.sc4child1 {
+  width: 200px;
+  text-align: center;
+  padding: 15px 10px;
+  background-color: blue;
+}
+
+.sc4child2 {
+  text-align: center;
+  padding: 15px 10px;
+  background-color: blue;
+}
+
+.sc4child3 {
+  width: 200px;
+  text-align: center;
+  padding: 15px 10px;
+  background-color: rgb(78, 196, 78);
 }
