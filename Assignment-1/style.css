@@ -1,0 +1,230 @@
+/* Scenario 1 flex start with 3 containers */
+.parent {
+  background-color: rgb(11, 11, 75);
+  display: flex;
+  height: 50px;
+  padding: 10px;
+  /* justify-content: flex-start; */
+}
+
+.child1 {
+  background-color: rgb(76, 76, 240);
+  padding: 15px;
+}
+
+.child2 {
+  background-color: rgb(76, 76, 240);
+  padding: 15px;
+}
+
+.child3 {
+  background-color: rgb(76, 76, 240);
+  padding: 15px;
+}
+
+/* scenario 2 - flex with 3 containers with same width centered  */
+
+.sc2parent {
+  background-color: rgb(11, 11, 75);
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+}
+
+.sc2child1 {
+  padding: 15px;
+  width: 30%;
+  text-align: center;
+  background-color: rgb(76, 76, 240);
+}
+
+.sc2child2 {
+  padding: 15px;
+  text-align: center;
+  width: 30%;
+  background-color: rgb(76, 76, 240);
+}
+
+.sc2child3 {
+  padding: 15px;
+  text-align: center;
+  width: 30%;
+  background-color: rgb(76, 76, 240);
+}
+
+/* Scenario 3 right container bigger than the rest */
+
+.sc3parent {
+  background-color: rgb(11, 11, 75);
+  height: 50px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+}
+
+.sc3child1 {
+  padding: 15px;
+  width: 20%;
+  text-align: center;
+  background-color: rgb(76, 76, 240);
+}
+
+.sc3child2 {
+  padding: 15px;
+  width: 20%;
+  text-align: center;
+  background-color: rgb(76, 76, 240);
+}
+
+.sc3child3 {
+  padding: 15px;
+  width: 50%;
+  background-color: rgb(78, 196, 78);
+}
+
+/* scenario 4 */
+
+.sc4parent {
+  display: flex;
+  height: 50px;
+  padding: 10px;
+  justify-content: center;
+  background-color: rgb(11, 11, 75);
+}
+
+.sc4child1 {
+  width: 10%;
+  text-align: center;
+  padding: 15px 10px;
+  background-color: blue;
+}
+
+.sc4child2 {
+  width: 80%;
+  text-align: center;
+  padding: 15px 10px;
+  background-color: blue;
+}
+
+.sc4child3 {
+  width: 10%;
+  padding: 15px 10px;
+  background-color: rgb(78, 196, 78);
+}
+
+/* scenario 5 */
+
+.sc5parent{
+    display: flex;
+  height: 50px;
+  padding: 10px;
+  background-color: rgb(11, 11, 75);
+}
+
+.sc5child1{
+  padding: 15px;
+  text-align: center;
+  background-color: rgb(76, 76, 240);
+
+}
+
+.sc5child2{
+  padding: 15px;
+  text-align: center;
+  background-color: rgb(76, 76, 240);
+}
+
+.sc5child3{
+  padding: 15px;
+  text-align: center;
+  background-color: rgb(76, 76, 240);
+}
+
+/* Scenario 6 */
+
+.sc6parent{
+  display: flex;
+  height: 50px;
+  padding: 10px;
+  background-color: rgb(11, 11, 75);
+}
+
+.sc6child1{
+  padding: 15px;
+  text-align: center;
+  background-color: rgb(76, 76, 240);
+
+}
+
+.sc6child2{
+  padding: 15px;
+  text-align: center;
+  background-color: rgb(76, 76, 240);
+}
+
+.sc6child3{
+  width: 90%;
+  padding: 15px;
+  text-align: center;
+  background-color: orange;
+}
+
+/* Scenario 7 */
+
+.sc7parent{
+  display: flex;
+  height: 100px;
+  padding: 10px;
+  background-color: rgb(11, 11, 75);
+}
+
+.sc7child1{
+  padding: 15px;
+  background-color: rgb(76, 76, 240);
+
+}
+
+.sc7child2{
+  padding: 10px;
+  width: 40%;
+  background-color: rgb(76, 76, 240);
+}
+
+.sc7child3{
+  padding: 15px;
+  width: 60%;
+  background-color: orange;
+}
+
+/* Scenario 8 */
+
+.sc8parent{
+  display: flex;
+  flex-wrap: wrap;
+  height: 110px;
+  padding-left: 10px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  background-color: rgb(11, 11, 75);
+}
+
+.sc8child1{
+  padding: 15px;
+  text-align: center;
+  background-color: rgb(76, 76, 240);
+
+}
+
+.sc8child2{
+  padding: 15px;
+  text-align: center;
+  background-color: rgb(76, 76, 240);
+}
+
+.sc8child3{
+  padding: 15px;
+  width: 4500px;
+  background-color: orange;
+}
